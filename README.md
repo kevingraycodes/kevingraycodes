@@ -8,7 +8,7 @@ With a background in web development, user interface design, and data science, m
 
 ## Currently Building
 
-### Total Runs Lab
+### [Total Runs Lab](https://github.com/kevingraycodes/total-runs-lab-showcase)
 
 An MLB predictive analytics platform that combines historical baseball statistics, weather conditions, pitching performance, and market data to model game outcomes.
 
